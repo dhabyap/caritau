@@ -1,0 +1,28 @@
+{
+  "name": "ngontennih-remotion",
+  "private": true,
+  "scripts": {
+    "start": "npx remotion studio",
+    "build": "npx remotion render src/index.ts Shorts out/video.mp4"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.122.0",
+    "@react-three/fiber": "^8.18.0",
+    "@remotion/three": "4.0.541",
+    "@remotion/transitions": "4.0.541",
+    "@types/three": "^0.187.0",
+    "edge-tts": "^1.0.1",
+    "esbuild": "0.28.1",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "remotion": "4.0.541",
+    "three": "^0.187.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.541",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,58 @@
+CRYPTO — FULL VO (EVENLABS)
+=============================
+
+Voice: male Indonesian, conversational, pace +8%
+
+====================================
+FULL SCRIPT (untuk generate satu voice panjang)
+====================================
+
+Dua koma lima triliun dolar. Itu total dunia crypto sekarang. Dua puluh dua ribu delapan ratus enam puluh enam koin berbeda. Kok bisa sebesar itu?
+
+Masalahnya bukan crypto-nya. Banyak orang cuma denger kata fluktuatif atau scam, terus takut. Padahal dia jalan dengan teknologi nyata.
+
+Inti crypto itu blockchain. Buku besar digital, terbagi jadi blok-blok. Tiap blok nyambung ke blok sebelumnya pakai kode kriptografi. Mau ubah satu, seluruh rantai rusak.
+
+Bitcoin punya batas: dua puluh satu juta koin. Nggak bisa ditambah. Sekarang udah ada dua puluh juta di peredaran. Makin langka, makin kuat.
+
+Crypto disimpan di wallet, yang punya kunci pribadi. Kunci itu sama sekali milik kamu. Nggak ada bank yang pegang. Tapi kalau kunci hilang, ya selesai.
+
+Kirim uang pakai crypto itu peer-to-peer. Langsung dari kamu ke orang lain. Nggak lewat bank, nggak lewat pihak ketiga. Nggak ada yang bisa ngerecokin.
+
+Jadi crypto itu: buku besar yang nggak bisa diubah, supply terbatas, kunci sepenuhnya milikmu, transfer tanpa bank. Pahami dulu, baru beli.
+
+Kalau mau mulai, pakai exchange resmi di Indonesia, kayak Indodax, Tokocrypto, atau Pintu. Mulai kecil, jangan taruh semua uang. Crypto naik turunnya tajam.
+
+Cek pilihan kita di link. Disclaimer: ini bukan saran finansial. Riset sendiri, mulai kecil, dan jangan taruh uang yang lo nggak siap kehilangan.
+
+
+====================================
+PER SCENE (untuk generate 9 part terpisah)
+====================================
+
+[1 HOOK]
+Dua koma lima triliun dolar. Itu total dunia crypto sekarang. Dua puluh dua ribu delapan ratus enam puluh enam koin berbeda. Kok bisa sebesar itu?
+
+[2 MASALAH]
+Masalahnya bukan crypto-nya. Banyak orang cuma denger kata fluktuatif atau scam, terus takut. Padahal dia jalan dengan teknologi nyata.
+
+[3 BLOCKCHAIN]
+Inti crypto itu blockchain. Buku besar digital, terbagi jadi blok-blok. Tiap blok nyambung ke blok sebelumnya pakai kode kriptografi. Mau ubah satu, seluruh rantai rusak.
+
+[4 SUPPLY]
+Bitcoin punya batas: dua puluh satu juta koin. Nggak bisa ditambah. Sekarang udah ada dua puluh juta di peredaran. Makin langka, makin kuat.
+
+[5 WALLET]
+Crypto disimpan di wallet, yang punya kunci pribadi. Kunci itu sama sekali milik kamu. Nggak ada bank yang pegang. Tapi kalau kunci hilang, ya selesai.
+
+[6 P2P]
+Kirim uang pakai crypto itu peer-to-peer. Langsung dari kamu ke orang lain. Nggak lewat bank, nggak lewat pihak ketiga. Nggak ada yang bisa ngerecokin.
+
+[7 KENAPA PENTING]
+Jadi crypto itu: buku besar yang nggak bisa diubah, supply terbatas, kunci sepenuhnya milikmu, transfer tanpa bank. Pahami dulu, baru beli.
+
+[8 PILIHAN KITA]
+Kalau mau mulai, pakai exchange resmi di Indonesia, kayak Indodax, Tokocrypto, atau Pintu. Mulai kecil, jangan taruh semua uang. Crypto naik turunnya tajam.
+
+[9 CTA + DISCLAIMER]
+Cek pilihan kita di link. Disclaimer: ini bukan saran finansial. Riset sendiri, mulai kecil, dan jangan taruh uang yang lo nggak siap kehilangan.

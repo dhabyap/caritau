@@ -1,0 +1,190 @@
+# VOICE-OVER CRYPTO — Semua Scene (untuk generate manual)
+
+Voice: id-ID-ArdiNeural, rate +8%
+Total: 9 scene
+Estimasi durasi total: 30–45 detik
+
+---
+
+## S01 — HOOK
+
+**VO:**
+Dua koma lima triliun dolar. Itu total dunia crypto sekarang. Dua puluh dua ribu delapan ratus enam puluh enam koin berbeda. Kok bisa sebesar itu?
+
+**Kata kunci untuk caption:**
+Dua koma lima triliun dolar
+Dua puluh dua ribu delapan ratus enam puluh enam koin berbeda
+Kok bisa sebesar itu
+
+---
+
+## S02 — MASALAH
+
+**VO:**
+Masalahnya bukan crypto-nya. Banyak orang cuma denger kata fluktuatif atau scam, terus takut. Padahal dia jalan dengan teknologi nyata.
+
+**Kata kunci untuk caption:**
+Masalahnya bukan crypto-nya
+Fluktuatif atau scam
+Padahal dia jalan dengan teknologi nyata
+
+---
+
+## S03 — BAGIAN 1: BLOCKCHAIN
+
+**VO:**
+Inti crypto itu blockchain. Buku besar digital, terbagi jadi blok-blok. Tiap blok nyambung ke blok sebelumnya pakai kode kriptografi. Mau ubah satu, seluruh rantai rusak.
+
+**Kata kunci untuk caption:**
+Inti crypto itu blockchain
+Buku besar digital, terbagi jadi blok-blok
+Mau ubah satu, seluruh rantai rusak
+
+---
+
+## S04 — BAGIAN 2: SUPPLY TERBATAS
+
+**VO:**
+Bitcoin punya batas: dua puluh satu juta koin. Nggak bisa ditambah. Sekarang udah ada dua puluh juta di peredaran. Makin langka, makin kuat.
+
+**Kata kunci untuk caption:**
+Bitcoin punya batas dua puluh satu juta koin
+Nggak bisa ditambah
+Makin langka, makin kuat
+
+---
+
+## S05 — BAGIAN 3: WALLET & KUNCI
+
+**VO:**
+Crypto disimpan di wallet, yang punya kunci pribadi. Kunci itu sama sekali milik kamu. Nggak ada bank yang pegang. Tapi kalau kunci hilang, ya selesai.
+
+**Kata kunci untuk caption:**
+Crypto disimpan di wallet
+Kunci itu sama sekali milik kamu
+Kalau kunci hilang, ya selesai
+
+---
+
+## S06 — BAGIAN 4: TRANSFER P2P
+
+**VO:**
+Kirim uang pakai crypto itu peer-to-peer. Langsung dari kamu ke orang lain. Nggak lewat bank, nggak lewat pihak ketiga. Nggak ada yang bisa ngerecokin.
+
+**Kata kunci untuk caption:**
+Kirim uang pakai crypto peer-to-peer
+Langsung dari kamu ke orang lain
+Nggak lewat bank, nggak lewat pihak ketiga
+
+---
+
+## S07 — KENAPA PENTING
+
+**VO:**
+Jadi crypto itu: buku besar yang nggak bisa diubah, supply terbatas, kunci sepenuhnya milikmu, transfer tanpa bank. Pahami dulu, baru beli.
+
+**Kata kunci untuk caption:**
+Buku besar yang nggak bisa diubah
+Supply terbatas
+Kunci sepenuhnya milikmu
+Pahami dulu, baru beli
+
+---
+
+## S08 — PILIHAN KITA
+
+**VO:**
+Kalau mau mulai, pakai exchange resmi di Indonesia, kayak Indodax, Tokocrypto, atau Pintu. Mulai kecil, jangan taruh semua uang. Crypto naik turunnya tajam.
+
+**Kata kunci untuk caption:**
+Pakai exchange resmi di Indonesia
+Indodax, Tokocrypto, atau Pintu
+Mulai kecil, jangan taruh semua uang
+
+---
+
+## S09 — CTA + DISCLAIMER
+
+**VO:**
+Cek pilihan kita di link. Disclaimer: ini bukan saran finansial. Riset sendiri, mulai kecil, dan jangan taruh uang yang lo nggak siap kehilangan.
+
+**Kata kunci untuk caption:**
+Cek pilihan kita di link
+Bukan saran finansial
+Jangan taruh uang yang lo nggak siap kehilangan
+
+---
+
+## REKAM SERI — Urutan TTS
+
+| File | Scene | Text VO (siap paste ke edge-tts) |
+|------|-------|----------------------------------|
+| s01.mp3 | Hook | Dua koma lima triliun dolar. Itu total dunia crypto sekarang. Dua puluh dua ribu delapan ratus enam puluh enam koin berbeda. Kok bisa sebesar itu? |
+| s02.mp3 | Masalah | Masalahnya bukan crypto-nya. Banyak orang cuma denger kata fluktuatif atau scam, terus takut. Padahal dia jalan dengan teknologi nyata. |
+| s03.mp3 | Blockchain | Inti crypto itu blockchain. Buku besar digital, terbagi jadi blok-blok. Tiap blok nyambung ke blok sebelumnya pakai kode kriptografi. Mau ubah satu, seluruh rantai rusak. |
+| s04.mp3 | Supply | Bitcoin punya batas: dua puluh satu juta koin. Nggak bisa ditambah. Sekarang udah ada dua puluh juta di peredaran. Makin langka, makin kuat. |
+| s05.mp3 | Wallet | Crypto disimpan di wallet, yang punya kunci pribadi. Kunci itu sama sekali milik kamu. Nggak ada bank yang pegang. Tapi kalau kunci hilang, ya selesai. |
+| s06.mp3 | P2P | Kirim uang pakai crypto itu peer-to-peer. Langsung dari kamu ke orang lain. Nggak lewat bank, nggak lewat pihak ketiga. Nggak ada yang bisa ngerecokin. |
+| s07.mp3 | Kenapa Penting | Jadi crypto itu: buku besar yang nggak bisa diubah, supply terbatas, kunci sepenuhnya milikmu, transfer tanpa bank. Pahami dulu, baru beli. |
+| s08.mp3 | Pilihan Kita | Kalau mau mulai, pakai exchange resmi di Indonesia, kayak Indodax, Tokocrypto, atau Pintu. Mulai kecil, jangan taruh semua uang. Crypto naik turunnya tajam. |
+| s09.mp3 | CTA | Cek pilihan kita di link. Disclaimer: ini bukan saran finansial. Riset sendiri, mulai kecil, dan jangan taruh uang yang lo nggak siap kehilangan. |
+
+---
+
+## COMMAND PASTE (edge-tts)
+
+```bash
+# S01
+edge-tts --voice id-ID-ArdiNeural --rate=+8% \
+  --text "Dua koma lima triliun dolar. Itu total dunia crypto sekarang. Dua puluh dua ribu delapan ratus enam puluh enam koin berbeda. Kok bisa sebesar itu?" \
+  --write-media out/s01.mp3 --write-subtitles out/s01.vtt
+
+# S02
+edge-tts --voice id-ID-ArdiNeural --rate=+8% \
+  --text "Masalahnya bukan crypto-nya. Banyak orang cuma denger kata fluktuatif atau scam, terus takut. Padahal dia jalan dengan teknologi nyata." \
+  --write-media out/s02.mp3 --write-subtitles out/s02.vtt
+
+# S03
+edge-tts --voice id-ID-ArdiNeural --rate=+8% \
+  --text "Inti crypto itu blockchain. Buku besar digital, terbagi jadi blok-blok. Tiap blok nyambung ke blok sebelumnya pakai kode kriptografi. Mau ubah satu, seluruh rantai rusak." \
+  --write-media out/s03.mp3 --write-subtitles out/s03.vtt
+
+# S04
+edge-tts --voice id-ID-ArdiNeural --rate=+8% \
+  --text "Bitcoin punya batas: dua puluh satu juta koin. Nggak bisa ditambah. Sekarang udah ada dua puluh juta di peredaran. Makin langka, makin kuat." \
+  --write-media out/s04.mp3 --write-subtitles out/s04.vtt
+
+# S05
+edge-tts --voice id-ID-ArdiNeural --rate=+8% \
+  --text "Crypto disimpan di wallet, yang punya kunci pribadi. Kunci itu sama sekali milik kamu. Nggak ada bank yang pegang. Tapi kalau kunci hilang, ya selesai." \
+  --write-media out/s05.mp3 --write-subtitles out/s05.vtt
+
+# S06
+edge-tts --voice id-ID-ArdiNeural --rate=+8% \
+  --text "Kirim uang pakai crypto itu peer-to-peer. Langsung dari kamu ke orang lain. Nggak lewat bank, nggak lewat pihak ketiga. Nggak ada yang bisa ngerecokin." \
+  --write-media out/s06.mp3 --write-subtitles out/s06.vtt
+
+# S07
+edge-tts --voice id-ID-ArdiNeural --rate=+8% \
+  --text "Jadi crypto itu: buku besar yang nggak bisa diubah, supply terbatas, kunci sepenuhnya milikmu, transfer tanpa bank. Pahami dulu, baru beli." \
+  --write-media out/s07.mp3 --write-subtitles out/s07.vtt
+
+# S08
+edge-tts --voice id-ID-ArdiNeural --rate=+8% \
+  --text "Kalau mau mulai, pakai exchange resmi di Indonesia, kayak Indodax, Tokocrypto, atau Pintu. Mulai kecil, jangan taruh semua uang. Crypto naik turunnya tajam." \
+  --write-media out/s08.mp3 --write-subtitles out/s08.vtt
+
+# S09
+edge-tts --voice id-ID-ArdiNeural --rate=+8% \
+  --text "Cek pilihan kita di link. Disclaimer: ini bukan saran finansial. Riset sendiri, mulai kecil, dan jangan taruh uang yang lo nggak siap kehilangan." \
+  --write-media out/s09.mp3 --write-subtitles out/s09.vtt
+```
+
+---
+
+## CATATAN
+
+- TTS edge-tts: angka sudah ditulis seperti diucapkan (dua koma lima, dua puluh dua ribu, dua puluh satu juta, dua puluh juta)
+- Kalau mau pakai voice lain: ganti `id-ID-ArdiNeural` ke `id-ID-GadisNeural`
+- Rate +8% sudah termasuk di command; kalau mau lebih cepat: `--rate=+12%`
+- Subtitle .vtt auto-generated oleh `--write-subtitles`, bisa langsung dipakai buat karaoke caption di Remotion
